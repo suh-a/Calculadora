@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Padrão</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Calculadora</h2>
+      <ul>
+        <li><a href="index.html" class="active">Padrão</a></li>
+        <li><a href="cientifica.html">Científica</a></li>
+        <li><a href="programador.html">Programador</a></li>
+        <li><a href="calculo-data.html">Cálculo de data</a></li>
+      </ul>
+
+      <h2>Conversor</h2>
+      <ul>
+        <li><a href="conversores/moeda.html">Moeda</a></li>
+        <li><a href="conversores/volume.html">Volume</a></li>
+        <li><a href="conversores/comprimento.html">Comprimento</a></li>
+        <li><a href="conversores/peso.html">Peso e massa</a></li>
+        <li><a href="conversores/temperatura.html">Temperatura</a></li>
+        <li><a href="conversores/energia.html">Energia</a></li>
+        <li><a href="conversores/area.html">Área</a></li>
+        <li><a href="conversores/velocidade.html">Velocidade</a></li>
+        <li><a href="conversores/tempo.html">Tempo</a></li>
+        <li><a href="conversores/potencia.html">Potência</a></li>
+        <li><a href="conversores/dados.html">Dados</a></li>
+        <li><a href="conversores/pressao.html">Pressão</a></li>
+        <li><a href="conversores/angulo.html">Ângulo</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <h1>Padrão</h1>
+      <div class="calculator">
+        <div class="display">
+          <input type="text" id="result" disabled value="0">
+        </div>
+        <div class="buttons">
+          <button class="btn function" onclick="clearEntry()">CE</button>
+          <button class="btn function" onclick="clearAll()">C</button>
+          <button class="btn function" onclick="backspace()">⌫</button>
+          <button class="btn operator" onclick="operate('/')">÷</button>
+
+          <button class="btn function" onclick="reciprocal()">1/x</button>
+          <button class="btn function" onclick="square()">x²</button>
+          <button class="btn function" onclick="sqrt()">√x</button>
+          <button class="btn operator" onclick="operate('*')">×</button>
+
+          <button class="btn number" onclick="appendNumber(7)">7</button>
+          <button class="btn number" onclick="appendNumber(8)">8</button>
+          <button class="btn number" onclick="appendNumber(9)">9</button>
+          <button class="btn operator" onclick="operate('-')">−</button>
+
+          <button class="btn number" onclick="appendNumber(4)">4</button>
+          <button class="btn number" onclick="appendNumber(5)">5</button>
+          <button class="btn number" onclick="appendNumber(6)">6</button>
+          <button class="btn operator" onclick="operate('+')">+</button>
+
+          <button class="btn number" onclick="appendNumber(1)">1</button>
+          <button class="btn number" onclick="appendNumber(2)">2</button>
+          <button class="btn number" onclick="appendNumber(3)">3</button>
+          <button class="btn equal" onclick="calculate()">=</button>
+
+          <button class="btn sign" onclick="changeSign()">±</button>
+          <button class="btn number" onclick="appendNumber(0)">0</button>
+          <button class="btn number" onclick="appendDot()">.</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
